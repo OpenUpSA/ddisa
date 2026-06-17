@@ -1,0 +1,144 @@
+@use '../styles/variables' as *;
+
+// === Hero ===
+.heroSection {
+  min-height: calc(100svh - $nav-height);
+}
+
+.heroContainer {
+  align-items: center;
+  text-align: center;
+
+  .buttonRow {
+    justify-content: center;
+  }
+}
+
+.heroContent {
+  align-self: stretch;
+}
+
+.heroTitle {
+  max-width: calc(var(--num, 0) * 1ch);
+  margin-inline: auto;
+  font-family: $font-family-primary;
+  font-size: $font-size-h1;
+  line-height: $lh-small;
+  font-weight: $font-weight-bold;
+  letter-spacing: $ls-tight;
+  text-wrap: balance;
+  text-shadow: 0 0.2em 0.4em $color-dark-900;
+  margin-bottom: $space-5;
+}
+
+.heroText {
+  max-width: calc(var(--num, 0) * 1ch);
+  margin-inline: auto;
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  line-height: $lh-huge;
+  font-weight: $font-weight-regular;
+  letter-spacing: $ls-normal;
+  color: #{color-mix(in srgb, currentColor 70%, transparent)};
+  margin-bottom: $space-6;
+}
+
+.buttonRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-5;
+  align-items: center;
+}
+
+// === Spacer ===
+.spacerMain {
+  height: $section-space-main;
+}
+
+// === Featured Stories ===
+.featuredSection {
+  margin-top: 0;
+  align-self: stretch;
+  text-align: start;
+}
+
+.featuredTitle {
+  max-width: calc(var(--num, 0) * 1ch);
+  font-family: $font-family-primary;
+  font-size: $font-size-h3;
+  line-height: $lh-medium;
+  font-weight: $font-weight-medium;
+  letter-spacing: $ls-tight;
+  text-wrap: balance;
+  margin-bottom: $space-5;
+}
+
+.blogGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+  gap: $site-gutter;
+  margin-bottom: $space-6;
+}
+
+.featuredBtnWrap {
+  display: flex;
+  justify-content: flex-end;
+}
+
+// === Section Title (what we offer, newsletter) ===
+.sectionTitle {
+  max-width: calc(var(--num, 0) * 1ch);
+  font-family: $font-family-primary;
+  font-size: $font-size-h2;
+  line-height: $lh-small;
+  font-weight: $font-weight-medium;
+  letter-spacing: $ls-tight;
+  text-wrap: balance;
+  margin-bottom: $space-5;
+}
+
+// === Offer Grid ===
+.offerGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $site-gutter;
+}
+
+// === Newsletter ===
+.newsletterGrid {
+  display: flex;
+  flex-direction: column;
+  gap: $site-gutter;
+}
+
+.newsletterIcon {
+  width: $space-8;
+  aspect-ratio: 1;
+}
+
+.newsletterContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.fadedText {
+  max-width: calc(var(--num, 0) * 1ch);
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  line-height: $lh-huge;
+  font-weight: $font-weight-regular;
+  color: #{color-mix(in srgb, currentColor 70%, transparent)};
+  margin-bottom: $space-6;
+}
+
+// === Container Queries ===
+@container (min-width: 50em) {
+  .offerGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .newsletterGrid {
+    display: grid;
+    grid-template-columns: 2fr 10fr;
+  }
+}

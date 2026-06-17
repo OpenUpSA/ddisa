@@ -1,0 +1,56 @@
+@use '../../styles/variables' as *;
+
+.btn {
+  border-radius: 100vw;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.5rem;
+  border: $border-width-main solid;
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  font-weight: $font-weight-regular;
+  line-height: 1;
+  text-align: center;
+  transition: all 0.2s ease;
+  text-decoration: none;
+  position: relative;
+  width: fit-content;
+}
+
+.btnPrimary {
+  background-color: $color-brand-500;
+  color: $color-dark-900;
+  border-color: $color-brand-500;
+
+  &:hover {
+    background-color: $color-dark-900;
+    color: $color-light-100;
+    border-color: $color-dark-900;
+  }
+}
+
+.btnSecondary {
+  background-color: transparent;
+  color: inherit;
+  border-color: $color-border;
+
+  &:hover {
+    background-color: $color-dark-900;
+    color: $color-light-100;
+    border-color: $color-dark-900;
+  }
+}
+
+.arrowIcon {
+  width: 0.8rem;
+  margin-top: -0.5rem;
+  margin-bottom: -0.5rem;
+  flex: none;
+}
+
+.arrowPath {
+  stroke: currentColor;
+  stroke-width: 2;
+}

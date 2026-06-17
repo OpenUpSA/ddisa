@@ -1,0 +1,41 @@
+@use '../styles/variables' as *;
+
+.tabsWrap {
+  margin-bottom: $space-6;
+}
+
+.tabButtons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $space-3;
+  border-bottom: $border-width-main solid $color-border;
+  padding-bottom: 0;
+}
+
+.tabButton {
+  padding: $space-3 $space-4;
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  font-weight: $font-weight-medium;
+  line-height: 1;
+  color: #{color-mix(in srgb, $color-text 60%, transparent)};
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+
+  &:hover {
+    color: $color-text;
+  }
+}
+
+.tabActive {
+  color: $color-text;
+  border-bottom-color: $color-brand-500;
+}
+
+.blogGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+  gap: $site-gutter;
+}

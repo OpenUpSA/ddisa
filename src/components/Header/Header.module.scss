@@ -1,0 +1,263 @@
+@use '../../styles/variables' as *;
+
+// === Outer wrapper ===
+.component {
+  background-color: $color-light-100;
+  container-type: inline-size;
+}
+
+// === Skip link ===
+.skip {
+  z-index: 2;
+  border: $border-width-main solid;
+  border-radius: $nav-radius;
+  background-color: $color-bg;
+  pointer-events: auto;
+  color: $color-text;
+  margin: 0.5rem;
+  padding: 0.5rem;
+  position: absolute;
+  inset: 0% auto auto 0%;
+  transform: translateX(-200%);
+  font-size: $font-size-small;
+
+  &:focus {
+    transform: translateX(0);
+  }
+}
+
+// === Desktop (hidden until container >= 65em) ===
+.desktop {
+  z-index: 1;
+  background-color: transparent;
+  display: none;
+  position: relative;
+}
+
+.desktopContain {
+  max-width: $max-width-main;
+  border-radius: $nav-radius;
+  background-color: $color-bg;
+  width: calc(100% - $site-margin * 2);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.desktopLayout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: $nav-height;
+  width: 100%;
+  max-width: $max-width-main;
+  margin-left: auto;
+  margin-right: auto;
+  pointer-events: auto;
+  gap: $space-3;
+}
+
+.logo {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 16.3rem;
+  position: relative;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.navList {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-end;
+  align-items: stretch;
+}
+
+.navItem {
+  display: flex;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  padding: 0 $space-3;
+  font-family: $font-family-primary;
+  font-weight: $font-weight-medium;
+  font-size: $font-size-main;
+  line-height: $lh-huge;
+  color: $color-text;
+  white-space: nowrap;
+  position: relative;
+  transition: background-color 0.2s ease;
+
+  &:hover {
+    background-color: $color-bg-2;
+  }
+}
+
+.active {
+  border-bottom: 2px solid $color-brand-500;
+}
+
+// === Mobile (shown by default) ===
+.mobileOuter {
+  z-index: 1;
+  margin-top: $site-margin;
+  background-color: transparent;
+  position: relative;
+}
+
+.mobileContain {
+  max-width: $max-width-main;
+  width: calc(100% - $site-margin * 2);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mobileLayout {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: $nav-height;
+  border-radius: $nav-radius;
+  background-color: $color-bg;
+  pointer-events: auto;
+  gap: $space-3;
+  padding: 0;
+  position: relative;
+}
+
+.mobileLogo {
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 14rem;
+  position: relative;
+}
+
+// Hamburger
+.hamburger {
+  z-index: 2;
+  flex: none;
+  width: 2rem;
+  aspect-ratio: 1;
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.hamburgerInner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: $nav-hamburger-gap;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.line {
+  width: 100%;
+  height: $nav-hamburger-thickness;
+  background-color: $color-text;
+  flex: none;
+  transition: all 0.2s ease;
+}
+
+.line1 {
+  transform: translateY(0) rotate(0);
+}
+
+.line2 {
+  transform: translateY(0) rotate(0);
+}
+
+.hamburgerOpen {
+  .line1 {
+    transform: translateY(calc(#{$nav-hamburger-thickness} * 0.5 + #{$nav-hamburger-gap} * 0.5)) rotate(-45deg);
+  }
+  .line2 {
+    transform: translateY(calc(#{$nav-hamburger-thickness} * -0.5 + #{$nav-hamburger-gap} * -0.5)) rotate(45deg);
+  }
+}
+
+// Mobile menu — off-canvas right panel
+.mobileMenu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100svh;
+  width: min(24rem, 85vw);
+  background-color: $color-bg;
+  z-index: 110;
+  transform: translateX(100%);
+  transition: transform 0.3s ease;
+  overflow-y: auto;
+  box-shadow: -0.25rem 0 1.25rem #{color-mix(in srgb, $color-dark-900, transparent 85%)};
+  padding-top: calc($nav-height + $site-margin + 1rem);
+
+  &.menuOpen {
+    transform: translateX(0);
+  }
+}
+
+.closeBtn {
+  position: absolute;
+  top: $site-margin;
+  right: $site-margin;
+  z-index: 1;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: $color-text;
+  padding: 0.25rem;
+  line-height: 1;
+}
+
+.mobileScroll {
+  padding: $space-8 $space-5;
+
+  .navList {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .navLink {
+    width: 100%;
+    padding: $space-2 0;
+    justify-content: flex-start;
+    height: auto;
+  }
+}
+
+// Backdrop overlay
+.backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: #{color-mix(in srgb, #061329, transparent 80%)};
+  z-index: 105;
+  animation: backdropIn 0.3s ease;
+}
+
+@keyframes backdropIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+// === Responsive: show desktop at 65em+ ===
+@container (min-width: 65em) {
+  .desktop {
+    display: block;
+  }
+
+  .mobileOuter {
+    display: none;
+  }
+}

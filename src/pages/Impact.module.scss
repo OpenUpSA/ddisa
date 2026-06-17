@@ -1,0 +1,142 @@
+@use '../styles/variables' as *;
+
+// === Lead text ===
+.lead {
+  max-width: calc(var(--num, 0) * 1ch);
+  font-family: $font-family-primary;
+  font-size: $font-size-h2;
+  line-height: $lh-small;
+  font-weight: $font-weight-medium;
+  letter-spacing: $ls-tight;
+  text-wrap: balance;
+  margin-bottom: $space-6;
+}
+
+// === Grant cards ===
+.cardGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $site-gutter;
+  margin-bottom: $space-8;
+}
+
+.grantCard {
+  padding: $space-4;
+  border: 1px solid $color-border;
+  border-radius: 1rem;
+  background-color: $color-light-100;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardContent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardIcon {
+  width: $space-8;
+  aspect-ratio: 1;
+  margin-bottom: $space-4;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.cardHeading {
+  font-family: $font-family-primary;
+  font-size: $font-size-h3;
+  line-height: $lh-medium;
+  font-weight: $font-weight-medium;
+  letter-spacing: $ls-tight;
+  text-wrap: balance;
+  margin-bottom: $space-5;
+}
+
+.cardText {
+  font-family: $font-family-primary;
+  font-size: $font-size-small;
+  line-height: $lh-huge;
+  font-weight: $font-weight-regular;
+  color: #{color-mix(in srgb, $color-text 70%, transparent)};
+  margin-bottom: $space-6;
+  flex: 1;
+}
+
+// === Logo grid ===
+.logoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $site-gutter;
+  align-items: center;
+}
+
+.logoLabel {
+  grid-column: 1 / -1;
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  line-height: $lh-large;
+  font-weight: $font-weight-bold;
+  align-self: center;
+}
+
+.logoItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    max-height: 4rem;
+    width: auto;
+    object-fit: contain;
+  }
+}
+
+// === FAQ ===
+.faqTitle {
+  font-family: $font-family-primary;
+  font-size: $font-size-h3;
+  line-height: $lh-medium;
+  font-weight: $font-weight-medium;
+  letter-spacing: $ls-tight;
+  margin-bottom: $space-6;
+}
+
+.faqItem {
+  padding: $space-5 0;
+  border-bottom: $border-width-main solid #{color-mix(in srgb, $color-light-100 20%, transparent)};
+}
+
+.faqQuestion {
+  font-family: $font-family-primary;
+  font-size: $font-size-h4;
+  line-height: $lh-medium;
+  font-weight: $font-weight-medium;
+  margin-bottom: $space-3;
+}
+
+.faqAnswer {
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  line-height: $lh-huge;
+  color: #{color-mix(in srgb, $color-light-100 70%, transparent)};
+}
+
+// === Container Queries ===
+@container (min-width: 50em) {
+  .cardGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .logoGrid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .logoLabel {
+    grid-column: span 1;
+  }
+}

@@ -1,0 +1,66 @@
+@use '../../styles/variables' as *;
+
+.section {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: stretch;
+  position: relative;
+}
+
+.dark {
+  background-color: $color-dark-900;
+  color: $color-light-100;
+}
+
+.light {
+  background-color: $color-light-100;
+  color: $color-dark-900;
+}
+
+.bgSlot {
+  pointer-events: none;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.bgGradWrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.bgGrad {
+  aspect-ratio: 1;
+  background-color: $color-brand-500;
+  filter: blur(13em);
+  width: 40rem;
+  margin-bottom: -25rem;
+  position: absolute;
+  inset: auto auto 0;
+}
+
+.bgGrad2 {
+  aspect-ratio: 16 / 9;
+  filter: blur(7.2em);
+  width: 25rem;
+  margin-bottom: -15rem;
+  margin-left: -49%;
+}
+
+.bgGrad3 {
+  aspect-ratio: 16 / 9;
+  filter: blur(7.2em);
+  width: 25rem;
+  margin-bottom: -12.5rem;
+  margin-right: -60%;
+}
+
+.spacerMain {
+  height: $section-space-main;
+}

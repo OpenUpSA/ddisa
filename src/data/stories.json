@@ -1,0 +1,225 @@
+{
+  "stories": [
+    {
+      "id": 1,
+      "tags": ["News"],
+      "featured": true,
+      "title": "Grantee spotlight: using mobile tech for civic engagement",
+      "date": "Coming soon",
+      "href": "/knowledge-hub"
+    },
+    {
+      "id": 2,
+      "tags": ["Research"],
+      "featured": true,
+      "title": "Digital democracy in Sub-Saharan Africa: challenges and opportunities",
+      "date": "Coming soon",
+      "href": "/knowledge-hub"
+    },
+    {
+      "id": 3,
+      "tags": ["Learning"],
+      "featured": true,
+      "title": "Community-led innovation in civic tech",
+      "date": "Coming soon",
+      "href": "/knowledge-hub"
+    },
+    {
+      "id": 4,
+      "tags": ["Opportunities"],
+      "featured": false,
+      "title": "Call for proposals: digital democracy grants",
+      "date": "Coming soon",
+      "href": "/knowledge-hub"
+    },
+    {
+      "id": 5,
+      "tags": ["Learning"],
+      "featured": false,
+      "title": "Building safer civic spaces online",
+      "date": "Coming soon",
+      "href": "/knowledge-hub"
+    },
+    {
+      "id": 6,
+      "tags": ["News"],
+      "featured": false,
+      "title": "DDISA network expansion across Sub-Saharan Africa",
+      "date": "Coming soon",
+      "href": "/knowledge-hub"
+    },
+    {
+      "id": 7,
+      "tags": ["News"],
+      "featured": true,
+      "title": "Announcing the 2026 DDISA grantee cohort",
+      "date": "Coming soon",
+      "href": "/knowledge-hub"
+    }
+  ],
+  "pages": {
+    "home": {
+      "hero": {
+        "title": "Spreading technology that empowers and democratises",
+        "content": "We believe that Africans should be active architects of their digital democratic futures, and not passive recipients of imported solutions.",
+        "numTitle": 34,
+        "numContent": 62
+      },
+      "featuredSection": {
+        "title": "Featured stories",
+        "numTitle": 20
+      },
+      "offerSection": {
+        "title": "We connect African innovators who believe that democracy works better when people have the digital tools to participate, empower their communities, hold power to account, and shape their own futures.",
+        "numTitle": 50,
+        "cards": [
+          {
+            "icon": "/images/resources.svg",
+            "heading": "Knowledge hub",
+            "text": "Find curated funding opportunities, learning resources, teaching aids, research and much more in our resource repository.",
+            "buttonLabel": "Explore hub content",
+            "buttonTo": "/knowledge-hub"
+          },
+          {
+            "icon": "/images/community.svg",
+            "heading": "Community",
+            "text": "Connect with a growing network of organisations, activists, and innovators working across the region and on various platforms.",
+            "buttonLabel": "Explore our community",
+            "buttonTo": "/community"
+          },
+          {
+            "icon": "/images/impact.svg",
+            "heading": "Project impacts",
+            "text": "Discover what is happening on the ground through project impact stories from individuals and organisations across our network.",
+            "buttonLabel": "Explore impacts",
+            "buttonTo": "/impact"
+          }
+        ]
+      },
+      "newsletter": {
+        "title": "Subscribe to our newsletter",
+        "numTitle": 40,
+        "content": "Be the first to find out about news and opportunities from our network. Get our newsletter sent direct to you every month",
+        "numContent": 60,
+        "buttonLabel": "Subscribe now",
+        "buttonHref": "https://mailchi.mp/9f04a4cfa509/ddisa-quarterly-newsletter-sign-up"
+      }
+    },
+    "about": {
+      "hero": {
+        "title": "Our network"
+      },
+      "whoWeAre": {
+        "title": "Who we are",
+        "numTitle": 40,
+        "content": "<p>Sub-Saharan Africa has vibrant innovation communities, which include grassroots organisations, civil society groups, and community-based actors across the region that work actively to strengthen digital democracy. We believe that Africans should be active architects of their digital democratic futures, and not passive recipients of imported solutions. Through peer learning, capacity-building and flexible funding, we support projects that use digital tools to advance participation, build safer civic spaces online, protect digital rights, and challenge power imbalances in how technology shapes democracy.</p><p>Digital democracy in Sub-Saharan Africa faces unique challenges: significant portions of the region\u2019s population remain offline, data remains expensive, internet shutdowns silence dissent, platform monopolies concentrate control, and digital inequality deepens existing exclusions. Yet across the continent, innovative actors are responding: from youth movements using social media to challenge entrenched power, to community organizations creating WhatsApp channels for local accountability, to digital rights groups protecting activists\u2019 online security. We exist to amplify and connect these efforts, recognising that there is no single model for digital democracy but rather a constellation of approaches emerging from diverse contexts.</p><p>This community is possible because of the Digital Democracy Innovation in Sub-Saharan Africa (DDISA) Fund, which is managed by OpenUp, a South African civic technology organisation with over a decade of experience strengthening democratic participation through responsible technology development.</p>",
+        "implementorsLabel": "Project implementors:",
+        "implementors": [
+          { "src": "/images/civicus.png", "alt": "CIVICUS" },
+          { "src": "/images/Openup.png", "alt": "OpenUp" },
+          { "src": "/images/ctin.png", "alt": "CTIN" },
+          { "src": "/images/WITS.png", "alt": "WITS" }
+        ]
+      },
+      "aboutDDI": {
+        "title": "About the DDI",
+        "numTitle": 40,
+        "content": "<p>The DDISA Fund is a regional programme of the <a href=\"https://digitaldemocracyinitiative.net/\">Digital Democracy Initiative</a>, which is funded by the Danish Ministry of Foreign Affairs and the European Union. CIVICUS, in partnership with Global Focus, is driving support to ensure that civil society \u2013 particularly marginalised actors in Global South countries where civic space is obstructed or repressed \u2013 is better prepared to use digital technology for civic engagement and to expand inclusive democracy and civic space.</p>",
+        "fundersLabel": "The DDI is funded by:",
+        "funders": [
+          { "src": "/images/norway.jpg", "alt": "Norway" },
+          { "src": "/images/eu-cofunded.jpg", "alt": "EU Co-funded" },
+          { "src": "/images/_mofaod.jpg", "alt": "MOFA OD" }
+        ]
+      },
+      "featuredSection": {
+        "title": "Featured stories"
+      },
+      "growingCommunity": {
+        "title": "A growing community",
+        "numTitle": 60,
+        "content": "We believe in collaboration and co-creation. To help build toward the grantee\u2019s impact in advancing Sub-Saharan African digital democracy, we will also provide additional forms of support, designed to meet the targeted needs of grantees, and to build toward a more sustainable ecosystem.",
+        "joinLabel": "Join the network",
+        "faq": [
+          {
+            "question": "Who can join the network?",
+            "answer": "These workshops are tailored to the specific needs of each cohort and focus on developing innovation, digital, and data skills. These will also have train-the-trainer components. Responsible technology components, like cybersecurity training, will help partners protect their data and advance their safe use of virtual platforms."
+          },
+          {
+            "question": "What does it cost?",
+            "answer": "Grantees have access to an innovation advice desk and dedicated technical assistance desks that provide support for both the technology development and data-related aspects of project implementation. This will help with making a more sustainable investment into digital capacities."
+          }
+        ]
+      }
+    },
+    "impact": {
+      "hero": {
+        "title": "Impact"
+      },
+      "lead": {
+        "content": "We fund and connect people across Africa who are developing democracy from the ground up.",
+        "num": 30
+      },
+      "cards": [
+        {
+          "icon": "/images/funding.png",
+          "heading": "Funding",
+          "text": "Grass-roots and community organisations looking to implement an innovative digital democracy project or initiative",
+          "buttonLabel": "See opportunities",
+          "buttonHref": "https://cdn.prod.website-files.com/698477a4b20f219bfe5a64f8/69d8f2bc108b1e49c05907dd_DDISA%20Fund%20Guide%20for%20Applicants%20(Extended).pdf"
+        },
+        {
+          "icon": "/images/community.png",
+          "heading": "Community",
+          "text": "Grass-roots and community organisations looking to implement an innovative digital democracy project or initiative",
+          "buttonLabel": "Join a community",
+          "buttonHref": "/community"
+        },
+        {
+          "icon": "/images/resources.png",
+          "heading": "Resources",
+          "text": "Grass-roots and community organisations looking to implement an innovative digital democracy project or initiative",
+          "buttonLabel": "Explore resources",
+          "buttonHref": "/knowledge-hub"
+        }
+      ],
+      "implementorsLabel": "Implemented by:",
+      "implementors": [
+        { "src": "/images/civicus.png", "alt": "CIVICUS" },
+        { "src": "/images/Openup.png", "alt": "OpenUp" },
+        { "src": "/images/ctin.png", "alt": "CTIN" },
+        { "src": "/images/WITS.png", "alt": "WITS" }
+      ],
+      "faqSection": {
+        "title": "How",
+        "items": [
+          {
+            "question": "What does \u201cdigital democracy\u201d mean in this context?",
+            "answer": "Digital democracy encompasses the full range of ways communities use, navigate, and advocate within digital systems, and with digital systems, to advance participation, transparency, rights, and equitable power \u2014 recognising that technology is never neutral, and its democratic impact depends on who controls it, who can access it, and how it is governed."
+          },
+          {
+            "question": "What does \u201cinnovation\u201d mean in this context?",
+            "answer": "Innovation doesn\u2019t mean building complex technology \u2014 it means finding contextually appropriate ways to advance digital democracy, whether through a community WhatsApp group for local accountability, data visualisation for budget transparency, digital security training for activists, or advocacy challenging internet shutdowns. We support projects with a digital or innovation element that experiment with solving real democratic challenges in your community, learn as they go, and share insights that can benefit the broader digital democracy ecosystem across Sub-Saharan Africa."
+          }
+        ]
+      }
+    },
+    "community": {
+      "hero": {
+        "title": "Our community"
+      }
+    },
+    "knowledgeHub": {
+      "hero": {
+        "title": "Knowledge Hub"
+      },
+      "tabs": [
+        { "id": "all", "label": "All categories" },
+        { "id": "opportunities", "label": "Opportunities" },
+        { "id": "learning", "label": "Learning" },
+        { "id": "research", "label": "Research" },
+        { "id": "news", "label": "News" }
+      ]
+    }
+  }
+}

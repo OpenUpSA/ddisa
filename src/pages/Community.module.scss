@@ -1,0 +1,29 @@
+@use '../styles/variables' as *;
+
+.globeWrap {
+  width: 100%;
+}
+
+.globePlaceholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: $space-5;
+  min-height: 420px;
+  border-radius: 1rem;
+  background-color: #{color-mix(in srgb, $color-light-100 5%, transparent)};
+  border: 1px solid #{color-mix(in srgb, $color-light-100 10%, transparent)};
+}
+
+.globeIcon {
+  width: 12rem;
+  height: 12rem;
+  opacity: 0.6;
+}
+
+.globeText {
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  color: #{color-mix(in srgb, $color-light-100 60%, transparent)};
+}

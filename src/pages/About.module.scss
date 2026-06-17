@@ -1,0 +1,154 @@
+@use '../styles/variables' as *;
+
+// === Sticky-left layout ===
+.stickyLayout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-6;
+}
+
+.stickyLeft {
+  align-self: start;
+}
+
+.stickyRight {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+}
+
+// === Columns layout ===
+.columnsLayout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $space-6;
+}
+
+.columnsLeft {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+}
+
+.columnsRight {
+  display: flex;
+  flex-direction: column;
+  gap: $space-5;
+}
+
+// === Headings ===
+.headingMax {
+  max-width: calc(var(--num, 0) * 1ch);
+}
+
+// === Text ===
+.faded {
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  line-height: $lh-huge;
+  font-weight: $font-weight-regular;
+  color: #{color-mix(in srgb, $color-text 70%, transparent)};
+
+  a {
+    text-decoration: underline;
+  }
+}
+
+.communityText {
+  margin-bottom: $space-5;
+}
+
+// === Logo grid ===
+.logoGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: $site-gutter;
+  margin-top: $space-8;
+  align-items: center;
+}
+
+.logoLabel {
+  grid-column: 1 / -1;
+  font-family: $font-family-primary;
+  font-size: $font-size-main;
+  line-height: $lh-large;
+  font-weight: $font-weight-bold;
+}
+
+.logoItem {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  img {
+    max-height: 4rem;
+    width: auto;
+    object-fit: contain;
+  }
+}
+
+// === Featured stories ===
+.featuredTitle {
+  font-family: $font-family-primary;
+  font-size: $font-size-h3;
+  line-height: $lh-medium;
+  font-weight: $font-weight-medium;
+  letter-spacing: $ls-tight;
+  text-wrap: balance;
+  margin-bottom: $space-5;
+}
+
+.blogGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(19rem, 100%), 1fr));
+  gap: $site-gutter;
+  margin-bottom: $space-6;
+}
+
+.featuredBtnWrap {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.featuredSection {
+  align-self: stretch;
+}
+
+// === Accordion ===
+.accordionItem {
+  padding: $space-5 0;
+  border-bottom: $border-width-main solid $color-border;
+}
+
+.accordionTitle {
+  font-family: $font-family-primary;
+  font-size: $font-size-h4;
+  line-height: $lh-medium;
+  font-weight: $font-weight-medium;
+  margin-bottom: $space-3;
+}
+
+.backgroundAlt {
+  background-color: $color-bg-2;
+}
+
+// === Container Queries ===
+@container (min-width: 50em) {
+  .stickyLayout {
+    grid-template-columns: 4fr 8fr;
+    gap: $site-gutter;
+  }
+
+  .columnsLayout {
+    grid-template-columns: 4fr 8fr;
+    gap: $site-gutter;
+  }
+
+  .logoGrid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .logoLabel {
+    grid-column: span 1;
+  }
+}
